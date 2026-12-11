@@ -1613,13 +1613,13 @@ __metadata:
   linkType: hard
 
 "@rollup/plugin-typescript@npm:^12.0.0":
-  version: 12.3.1
-  resolution: "@rollup/plugin-typescript@npm:12.3.1"
+  version: 12.4.0
+  resolution: "@rollup/plugin-typescript@npm:12.4.0"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.1.0"
+    "@rollup/pluginutils": "npm:^5.6.0"
     resolve: "npm:^1.22.1"
   peerDependencies:
-    rollup: ^2.14.0||^3.0.0||^4.0.0
+    rollup: ^2.14.0||^3.0.0||^4.0.0||^5.0.0
     tslib: "*"
     typescript: ">=3.7.0"
   peerDependenciesMeta:
@@ -1627,23 +1627,7 @@ __metadata:
       optional: true
     tslib:
       optional: true
-  checksum: 10c0/1b10a6bb6f54cc904a52cd5e968d2fbd203995c9ddc967090131d46095c4658449d236c56354f5c07f38bd7ed672537e3034e1113bdd29a3baa05e92b9ec259c
-  languageName: node
-  linkType: hard
-
-"@rollup/pluginutils@npm:^5.1.0":
-  version: 5.1.0
-  resolution: "@rollup/pluginutils@npm:5.1.0"
-  dependencies:
-    "@types/estree": "npm:^1.0.0"
-    estree-walker: "npm:^2.0.2"
-    picomatch: "npm:^2.3.1"
-  peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
-  peerDependenciesMeta:
-    rollup:
-      optional: true
-  checksum: 10c0/c7bed15711f942d6fdd3470fef4105b73991f99a478605e13d41888963330a6f9e32be37e6ddb13f012bc7673ff5e54f06f59fd47109436c1c513986a8a7612d
+  checksum: 10c0/ea6bdb70c067786ac95170cbb194f854a107547f41748e26d7355e507aa43f5ff2d55f64ea7193d7f1f9cd736e2b91da9291e87e6c1324bc9e43576ce499426a
   languageName: node
   linkType: hard
 
